@@ -15,8 +15,8 @@ A playbook is a JSON file that will be used by one of our [scraping engines](./a
 
 ## Playbooks definitions 🧾
 
-| Key | Description | Type | Required | Example |
-| --- | ----------- | ---- | -------- | ------- ||
+| Key                                                | Description                                                                                                                | Type         | Required                                   | Example                                                   |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------ | --------------------------------------------------------- |
 | `country`                                          | Country details                                                                                                            | JSON         | Yes                                        | [See example](playbooks/IN.json)                          |
 | `country.iso`                                      | [alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements) of the country          | String       | Yes                                        | `"iso": "IN"`                                             |
 | `country.name`                                     | Name of the country                                                                                                        | String       | Yes                                        | `"name": "India"`                                         |
