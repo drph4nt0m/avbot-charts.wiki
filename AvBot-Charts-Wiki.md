@@ -1,0 +1,1 @@
+- [Playbooks](https://github.com/drph4nt0m/avbot-charts/wiki/Playbooks)
